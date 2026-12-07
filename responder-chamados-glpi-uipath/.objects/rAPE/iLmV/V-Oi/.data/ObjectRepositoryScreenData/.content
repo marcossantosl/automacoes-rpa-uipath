@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="J45oXohNsEe7ZgZ8o0ai4A" Reference="1GdAO05-kUSm0MyX40KrRg/V-OibwxU5E2fx0Vc0qxAGg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" BrowserType="Edge" ContentHash="P1-c-sSwhUWG3fslHoeCSA" Reference="1GdAO05-kUSm0MyX40KrRg/V-OibwxU5E2fx0Vc0qxAGg" Selector="&lt;html title='*' app='msedge.exe' /&gt;" Url="https://glpi.exemplo.com.br/" Version="V3">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="5b8e46d538ba1ea91438b4761006b83f.jpg" xmlns="">0cul403rRuECHRpgKsr3ZXg</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

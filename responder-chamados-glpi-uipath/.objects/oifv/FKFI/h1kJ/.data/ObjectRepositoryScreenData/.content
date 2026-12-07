@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="h5e48nwUSUaUbjejXeYnsQ" Reference="1GdAO05-kUSm0MyX40KrRg/h1kJDti_Tk6in6JJMqGVsw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="118, 99, 960, 531" ContentHash="ikW6i810cUiB6jt8-b4RrQ" FilePath="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMZSURBVDhPXdJrSJNRGAfw11S87WZSCFES9KmLbXM1s4FS2c25LTXtwoqym4EVRLFRlmFqkvOydNZ6/RAVohUSREHlbs7Ne22+27JNrSgNixZZy4j2j71TS//wfDvP75znnEMQc7LG8I0UmD55k0wfwLe4ILA6sK63H6k2k2+T47FB7G5OmNtDR6CbFAn0P3wCw1fwjB/Aax9GotkJrsUOruUFUvrakWZ/CrH7jj/3nYac1ZykmxTxdRN+vt4LnuEjVhvfYpXJTQOrzEFgbbcFm533sG2wGfLRKzg0fvYfwmvz+fi6CXD1n8E1jCHR+AYrjC4sN9mx3GQDz9qD5F4dNlItyHRrsW/0Ag6PF6LQe0BEcJ//JLltE1hCuhBX3oX5FS+x4KoN8VVWLG3qo4FA8a1GiPoeYQulhcxdiaOfClD4ZY+HWNk6/odT0gFmmQPsSjdiq4cQpx7GQs0I4huGsKi+iwa4Zj3W97Rgu6MK2Z5iyN8ew+HRXSAWkyOIumhDTPkgmBVusCs9QaS0HwlV9lvxDR7jsvudEFrvIq2nFtsHyiGlTkL+5iCOvBeDCOwaUexE1OVXiC4bBKPiNVhnDIjJuGqdviPhw46hZHMDUrtUSO8vpYE8507sHxKDCCtyIPyiCxGXXIgMICVOxMiugZl1/fTMK+lvkkKjGiKLClu7j0Jqy8duVxbkrjQvMe+cA2FFzhkk6sQzMGR1YGbfMP0DtGNC/RWsNxVjQ/sRyPpkyLWl+/dSKXlEiNLhDSChU0h0/gMwdmjAyGrwM3c25gWAtbpSkVBf1ppqLBhLb8/zijszW3P600RBXkGRIUoHaOS8ExEFT4JA4BQ5pJ+VrZ3966YSm6Gi8WAUlC9ESdFI+CkzGLJ6GghArGwtWFnXf7NlGg9bWmfgSGq9HHH179gMle9/QEQoKP80Ei1vCgJSNVg76gMA2DIN2NI6cCS14Iir/bEZqqkRZiP0SUIVdkTLm4NjZNaAKakBW6Kmi5NZ4+OIq+c0/x8FRYYpB76HKgcQfrYXkcefISb/AebLb/9iS9SNc5f/BVJE84OjTSkMAAAAAElFTkSuQmCC" Reference="1GdAO05-kUSm0MyX40KrRg/h1kJDti_Tk6in6JJMqGVsw" Selector="&lt;wnd app='msedge.exe' title='Abrir' /&gt;" Version="V3">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.Url>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Url>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="ecb55a8ad2e43cd6274c26a95792c15f.jpg" xmlns="">00LoRtGuc3Eq3zFsXxb2vRQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Configuration",
+  "Type": "Element",
+  "Id": "5oKD7v0SuECvRNsqN7GZBQ",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/5oKD7v0SuECvRNsqN7GZBQ",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/67QHAcJtvUWwe_jQBEhzwQ",
+  "Created": "2026-08-13T17:40:34.4128931Z",
+  "Updated": "2026-08-13T17:40:34.4128931Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

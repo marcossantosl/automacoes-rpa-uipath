@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Nome",
+  "Type": "Element",
+  "Id": "I04RmpwLUUKTxl2c__k8ww",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/I04RmpwLUUKTxl2c__k8ww",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/h1kJDti_Tk6in6JJMqGVsw",
+  "Created": "2026-06-18T11:17:22.5399763Z",
+  "Updated": "2026-06-18T11:17:22.5399763Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "ITP-TI-001- Manual GLPI…",
+  "Type": "Element",
+  "Id": "OEpfgSO7BUGTrsuqS--2kg",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/OEpfgSO7BUGTrsuqS--2kg",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/h1kJDti_Tk6in6JJMqGVsw",
+  "Created": "2026-06-18T11:26:33.0157284Z",
+  "Updated": "2026-06-18T11:26:33.0157284Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Nova guia",
+  "Type": "App",
+  "Id": "FVkfIgWDfU2bNcxpFU-YCw",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/FVkfIgWDfU2bNcxpFU-YCw",
+  "Created": "2026-08-11T19:18:28.6044123Z",
+  "Updated": "2026-08-11T19:18:28.6044123Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

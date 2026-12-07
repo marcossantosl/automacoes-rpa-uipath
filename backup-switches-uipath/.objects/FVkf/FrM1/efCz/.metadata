@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Nova guia(2)",
+  "Type": "Screen",
+  "Id": "efCzZfmzb0W4egFUNY9o8A",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/efCzZfmzb0W4egFUNY9o8A",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/FrM1UWV5e0q4MU0M8DUT3g",
+  "Created": "2026-08-18T13:03:08.6325075Z",
+  "Updated": "2026-08-18T13:03:08.6325075Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

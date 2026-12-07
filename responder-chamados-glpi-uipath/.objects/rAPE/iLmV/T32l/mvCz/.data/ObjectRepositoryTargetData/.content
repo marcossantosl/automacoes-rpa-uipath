@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7pVni43PvkOKfIRcDb595A" Reference="1GdAO05-kUSm0MyX40KrRg/mvCzUqS_WEakvH0jyuA5sg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" ContentHash="66zgYEG610-nAfbRfX50Xg" DesignTimeRectangle="179, 460, 556, 24" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl idx='2' name='Nome:' role='window' /&gt;" Guid="a322eba1-a1f0-4e9f-bc5a-e367c3d91f89" ImageAccuracyArgument="0" Reference="1GdAO05-kUSm0MyX40KrRg/mvCzUqS_WEakvH0jyuA5sg" ScopeSelectorArgument="&lt;wnd app='msedge.exe' title='Abrir' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="858a1aa15b4b260385560d6e21efde1b.jpg" xmlns="">08PKRCHHKsEOWXtfsSsn-TQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

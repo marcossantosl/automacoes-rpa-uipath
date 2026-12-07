@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rTmx9fAF8EmtH2geU8xL5A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="10.0.0.30" DesignTimeRectangle="1335, 113, 33, 10" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Log Out' parentid='top' tag='SPAN' /&gt;" Guid="e15626c1-7e8a-4c35-b4aa-5e3f614b5f92" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TL-SG3428 2.0' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="71cf28a9d9371c1872248bb9389d7f42.jpg" xmlns="">08VDECtgWykCu-TUh43y4bw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BMtrYpOdFUGLpaC1cq8zNQ" Reference="1GdAO05-kUSm0MyX40KrRg/PsXD9JmVNUGJ_ihbuTzpqw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="glpi.exemplo.com.br/front/ticket.form.php" DesignTimeRectangle="1567, 461, 291, 25" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='option' tag='LI' aaname='Fechado' /&gt;" Guid="ae826e6f-e165-43c3-a3be-cc7df13ab1cb" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Chamado (*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="95413bef251a611e2d805efe063bdad5.jpg" xmlns="">0Qjfa9F5iZEK9wKKRJJefJQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

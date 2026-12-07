@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Salvar",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "cvWvCG7xhE6iIYdfO_4xeQ",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/cvWvCG7xhE6iIYdfO_4xeQ",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/V-OibwxU5E2fx0Vc0qxAGg",
+  "Created": "2026-08-06T18:30:33.45074Z",
+  "Updated": "2026-08-06T18:30:33.45074Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

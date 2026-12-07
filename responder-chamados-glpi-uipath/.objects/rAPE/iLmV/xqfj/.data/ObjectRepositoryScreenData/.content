@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="9VKk4LVTO06OdnD7wkWJGg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" Selector="&lt;html title='Autenticação - GLPI' app='msedge.exe' /&gt;" Url="glpi.exemplo.com.br" />
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Nome",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "mvCzUqS_WEakvH0jyuA5sg",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/mvCzUqS_WEakvH0jyuA5sg",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/T32lvIcjq0Otklo96ImI7w",
+  "Created": "2026-06-17T16:23:41.106225Z",
+  "Updated": "2026-06-17T16:23:41.106225Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

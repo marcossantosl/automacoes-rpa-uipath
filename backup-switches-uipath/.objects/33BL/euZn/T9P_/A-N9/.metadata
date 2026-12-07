@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Export",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "A-N9cb4qL0qqlVgbd5Un4w",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/A-N9cb4qL0qqlVgbd5Un4w",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/T9P_nxtgtk2li_DHam1saw",
+  "Created": "2026-08-11T18:23:22.4786342Z",
+  "Updated": "2026-08-11T18:23:22.4786342Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

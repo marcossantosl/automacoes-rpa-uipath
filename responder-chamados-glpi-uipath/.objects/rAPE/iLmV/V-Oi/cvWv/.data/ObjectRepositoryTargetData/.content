@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ef2nGD3ozEmcrifIyClgoQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="glpi.exemplo.com.br/front/ticket.form.php" DesignTimeRectangle="1781, 984, 92, 42" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl name='update' tag='BUTTON' type='submit' class='btn btn-primary' aaname='Salvar' matching:name='fuzzy' fuzzylevel:name='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Salvar' /&gt;" Guid="98bbc700-25e5-41dd-95c7-5add08c9d1d2" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Chamado (*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1814, 995, 42, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='right-actions' tag='SPAN' type='' class='d-none d-xl-block' aaname='Salvar' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Salvar' /&gt;" Guid="e489bca2-5e96-496d-9a38-51f7eaa36185" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8250fd3c26685145bd0634ab514f674f.jpg" xmlns="">0jiqiwgp2P0K6aqECvnG-4g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

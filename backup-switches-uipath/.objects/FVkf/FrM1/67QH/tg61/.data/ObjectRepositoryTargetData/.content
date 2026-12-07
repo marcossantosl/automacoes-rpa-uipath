@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4LcnxYkY1UW3evPqtAVy1Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="10.0.0.64" DesignTimeRectangle="368, 497, 210, 36" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='System Tools' class='more' parentid='menu' tag='A' /&gt;" Guid="a83d8254-390e-4b87-84d2-b21bd522b168" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SG3452 1.20' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2bcd68b65ac64c003571707e97734fb6.jpg" xmlns="">036vFYK2DNkiqKN1P8n23eQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

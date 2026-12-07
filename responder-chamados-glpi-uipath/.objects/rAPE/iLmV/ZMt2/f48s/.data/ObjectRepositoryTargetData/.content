@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vblYXaxmEUiwAQOQC42S9Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="glpi.exemplo.com.br/front/ticket.php" DesignTimeRectangle="382, 104, 74, 14" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='here' tag='A' /&gt;" Guid="fcb69242-c0bf-4890-b087-c782c21fa363" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Chamados - GLPI' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c445e6a30c3087365e7c26c2dc4b1192.jpg" xmlns="">0MiHLxHzg7kmJ3_XwycqivQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

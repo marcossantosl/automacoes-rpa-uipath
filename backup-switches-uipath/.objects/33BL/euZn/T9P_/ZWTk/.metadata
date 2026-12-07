@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Aviso de arquivo dos do…(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "ZWTkupYFPUGOhbK6Qi4-8Q",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/ZWTkupYFPUGOhbK6Qi4-8Q",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/T9P_nxtgtk2li_DHam1saw",
+  "Created": "2026-08-11T18:42:25.0054003Z",
+  "Updated": "2026-08-11T18:42:25.0054003Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

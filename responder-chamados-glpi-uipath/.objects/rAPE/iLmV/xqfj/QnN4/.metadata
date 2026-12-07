@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Faça login para sua con…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "QnN4By5o90WXkTMsREDOjA",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/QnN4By5o90WXkTMsREDOjA",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/xqfjroipOkyc8LuoBsuxYQ",
+  "Created": "2026-06-17T16:59:25.9411775Z",
+  "Updated": "2026-06-17T16:59:25.9411775Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

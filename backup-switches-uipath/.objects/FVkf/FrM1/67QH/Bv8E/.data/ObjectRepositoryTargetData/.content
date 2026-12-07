@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="P-g6iKQ-sEO51P1Jwa_xow" Reference="q1Uzsq5GRkSigeBmoLw-Ew/Bv8EyeZcjUeCVe_c0rMu3Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="downloads" DesignTimeRectangle="1226, 283, 20, 21" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Histórico de downloads' role='document' /&gt;&#xD;&#xA;&lt;ctrl name='*sysConfigBackup.cfg*' role='row' /&gt;&#xD;&#xA;&lt;ctrl name='*Mais ações*' role='cell' /&gt;&#xD;&#xA;&lt;ctrl name='Mais ações' role='menu button' /&gt;" Guid="7ec08a44-d979-426d-bb49-fc66b9821b84" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Histórico de downloads - Google Chrome' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d545f9dffd8fbab32bb4fb4c9a29bc9e.jpg" xmlns="">0aQPlLwB9B0qvpFSZOjsEEA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

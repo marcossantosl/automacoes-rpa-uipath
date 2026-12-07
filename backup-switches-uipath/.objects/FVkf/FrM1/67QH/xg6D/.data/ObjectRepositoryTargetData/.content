@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="p7P4ZWx8a0KPDjqY2oHcNg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="10.0.0.12/login.html" DesignTimeRectangle="671, 369, 125, 35" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='login_logo' tag='DIV' /&gt;" Guid="36213c77-ff80-4ef0-bb5f-ea57f2ed8b40" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="624021c64808fa7590cf3e5206544bf6.jpg" xmlns="">03oTOjPKquUezu4ONwaJ_fQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

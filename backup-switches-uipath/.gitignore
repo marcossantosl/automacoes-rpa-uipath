@@ -1,0 +1,10 @@
+# Cache e arquivos locais do UiPath Studio
+.local/
+.storage/
+.screenshots/
+*.bak
+*.nupkg
+
+# Capturas de tela do Object Repository (mostram telas internas)
+.objects/**/.images/
+**/.images/

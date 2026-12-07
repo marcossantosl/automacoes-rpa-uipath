@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wdY3gSVQKESf6q4PxFB3xw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="10.0.0.30" DesignTimeRectangle="1745, 52, 32, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='TL-SG3428 2.0 — Microsoft Edge' role='pane' /&gt;&lt;ctrl name='Barra de aplicativos' role='tool bar' /&gt;&lt;ctrl name='Aviso de arquivo dos downloads' role='push button' /&gt;" Guid="049c943d-bb4c-46f3-bcda-1066b265620e" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='TL-SG3428 2.0 e mais 1 página - Perfil 1 — Microsoft​ Edge' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="26114210cc58a0a947d8c985d0d9ba51.jpg" xmlns="">0v4EIsGckeUaDYpqfmT_bsA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

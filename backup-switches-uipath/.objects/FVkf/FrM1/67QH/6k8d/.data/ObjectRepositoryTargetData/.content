@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5QiPp9_G9Ua7yviwMxa9Yw" Reference="q1Uzsq5GRkSigeBmoLw-Ew/6k8dY0EyOEOhhonF1uH8Ww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="downloads" DesignTimeRectangle="1212, 277, 33, 33" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Histórico de downloads' role='document' /&gt;&#xD;&#xA;&lt;ctrl role='row' idx='1' /&gt;&#xD;&#xA;&lt;ctrl name='Mostrar na pasta' role='push button' /&gt;" Guid="cff37112-50ae-4db7-a278-f32d5f7c1414" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Histórico de downloads - Google Chrome' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e5c45c387f7017ae048921bdc53e424b.jpg" xmlns="">0S8SEvy2iPkudhQrZxi_VBg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

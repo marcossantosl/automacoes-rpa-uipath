@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="um-q08QBR0WYUyVpdvjmbQ" Reference="1GdAO05-kUSm0MyX40KrRg/1kROeGnzDUqe-pPjMZAHyw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="glpi.exemplo.com.br/front/ticket.form.php" DesignTimeRectangle="729, 905, 280, 29" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='*' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='file' class='form-control' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="afb59f1b-0117-488c-a491-d96796578497" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Chamado (*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="774, 890, 190, 14" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='b' parentid='dropdoc303354994' tag='SPAN' type='' aaname='Arraste e solte seu arquivo aqui, ou' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Arraste e solte seu arquivo aqui, ou' /&gt;" Guid="6c7b2334-0262-4f7a-83b6-9d7cbee1f811" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d6c1090506805603073bcdb6753b3c96.jpg" xmlns="">07IExY-EkLEaFQRhjZXUwAg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "MAINTENANCE",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "XFYJYm5LdEChCBO_f2P5vg",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/XFYJYm5LdEChCBO_f2P5vg",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/67QHAcJtvUWwe_jQBEhzwQ",
+  "Created": "2026-08-13T17:40:15.3694035Z",
+  "Updated": "2026-08-13T17:40:15.3694035Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

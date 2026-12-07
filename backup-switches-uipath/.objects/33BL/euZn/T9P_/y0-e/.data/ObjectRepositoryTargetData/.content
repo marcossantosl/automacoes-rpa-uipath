@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YecqtAXGiE2d9oxchUO0NQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="10.0.0.30" DesignTimeRectangle="374, 420, 149, 36" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='System Tools' class='text' parentid='menu' tag='SPAN' /&gt;" Guid="ede75d30-8c1b-4e59-8125-ffdbc598b411" ScopeSelectorArgument="&lt;html app='msedge.exe' title='TL-SG3428 2.0' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ed080e1cb30e2cb3d64d63b50ba32f7e.jpg" xmlns="">0vja1iPHgokqYyWUOiAAqbQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

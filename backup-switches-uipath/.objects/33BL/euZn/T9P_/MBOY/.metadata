@@ -1,0 +1,14 @@
+﻿{
+  "Name": "editable text Barra de …",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "MBOYB-2cbk-XeqemDhcuHA",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/MBOYB-2cbk-XeqemDhcuHA",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/T9P_nxtgtk2li_DHam1saw",
+  "Created": "2026-08-11T17:56:05.2684537Z",
+  "Updated": "2026-08-11T17:56:05.2684537Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

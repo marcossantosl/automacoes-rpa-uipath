@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Abrir",
+  "Type": "Element",
+  "Id": "yz4IO3lzTU2xpCO7V9z5fg",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/yz4IO3lzTU2xpCO7V9z5fg",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/TMo-3kfmuE2dPN2D4H7H8w",
+  "Created": "2026-06-17T16:20:54.6528334Z",
+  "Updated": "2026-06-17T16:20:54.6528334Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

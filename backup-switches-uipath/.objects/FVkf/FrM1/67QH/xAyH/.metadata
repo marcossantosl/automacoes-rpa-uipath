@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Backup Configuration",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "xAyHo3BlmEW243YmSr-ubg",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/xAyHo3BlmEW243YmSr-ubg",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/67QHAcJtvUWwe_jQBEhzwQ",
+  "Created": "2026-08-13T17:40:57.2511534Z",
+  "Updated": "2026-08-13T17:40:57.2511534Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

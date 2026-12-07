@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IyfcnSiVhkmAqIN6gb_mJg" Reference="1GdAO05-kUSm0MyX40KrRg/a3CbzuEM2UmklUTy_M6LLg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" ContentHash="v_MkIRv3FEWcwhRHk5KFug" DesignTimeRectangle="747, 480, 88, 26" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd title='&amp;amp;Abrir' /&gt;" Guid="a7820d41-9d1e-4286-880e-64d40c3c11f5" ImageAccuracyArgument="0" Reference="1GdAO05-kUSm0MyX40KrRg/a3CbzuEM2UmklUTy_M6LLg" ScopeSelectorArgument="&lt;wnd app='msedge.exe' title='Abrir' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="ee70617c70c1810a7b520b6e5977ea7e.jpg" xmlns="">0tqBvl6wHnU-zRpLQX7bd-A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

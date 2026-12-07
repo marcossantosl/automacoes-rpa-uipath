@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="rMY-lKssq0KxS_Y1zol1qw" Reference="1GdAO05-kUSm0MyX40KrRg/T32lvIcjq0Otklo96ImI7w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="23, 315, 1575, 1050" BrowserType="Edge" ContentHash="LoOhLe7KfUK2y_9F2L_lRg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAOGSURBVFhHtddp6OZTFAfwMWOGsWSMfS3bNJNlNJ+QLFmiCElTvGEskayRbHlBljfyyhZlS7yRJfsSkqUUUeStJIVkV5KtM507/X7nf5/H33/41unpub97zvfcc88599558/4lUIfWIsZTNpgiE/WnoioNiBZgQyzCTjgMp+EiXIsbcTOux5VYjvkjY9PQIZ6PhdgGJ+A2vI2f8Ncs5AJsNDLaQw1VEm+J4/AUfu0Y/yPHf8aP+Bzv4WU8jdfT6YUjsooO+RKsxkcd0pDf8C3ewNU4FJuPjBbUyK5DIY49jj17skMa8ie+wB3Yc2QoMZFoEppCkh+MTzvELdwR2lU9/TlhQB6yT+5hJW7kj0ZODOZXc3NHJtsLHeImr0XJ5dyqvn7Iuj6pQ9rkS5yRc6t6d6yHGfMG4V+MlzrETSLTF/d0y1jk0CYZza1TRpXR04vBrbKsKnHI77inKVcD2Aw7Y28cjdNxeXbEkPNxCDYdKTak1/t2iJt8hyuKzsZJehDWZGd8Dm9m44lKeTHllfwfW7xoaKcZi253VIe4ydc4r+hEkzoc5+BiXJI9/wbcmz3kmeyEIZHcd0akh3aasXDgiA5xk29wYc6dsQVDZGT2x63FgYjO3ZMcaJ2vEjf5BTfl3Kq+FnUc5yZxcyK24dLIl9HEhgxpEFXyJo9XnWnAVXg+yZ/FE1gZi60T22+UYZx2lbjJJ9hvqFMxsLUi9zsciAhEIp7VjuOufjaiEzvETeK4vX0wv+q337ikxKUkFhMrj+y/BktHCj1Ew0iPgzBOvOrEVzh7MH+dDMaOxyOZ9dHYog/sMNSZgYH3kYyRwRHuSt4kDqpuMmVZ3perjoVEaW43+D5WGKKsInpC3GgqeZPvc5WnRNmlTpRx1P+reBinYoue/YkoThyA+zvkQ/ksG04QR8jfyfpfOTKcmIsTcQGNm26UUO8uOJT4/gM+zgR8KB27K2/I246IpqF6il1wLK7L0orrWHVgmkQnXTEy+k+o2Z1jUapH4jG8jwcz5LHn4dhbmTsf4gO8m8f4A+0iM2tUB7JEz8yL6GU4MM/66KDbY1fsjr2wLH/3wG5RhtEfRgST0CGOl8/JuCUdiHYapCO92WCqTv2YxMfEMZyXjFjhqParzpxQjSTxqnzrRfhitaMnVdVZb2TY490X17IdgzDP9dFj8j8nbkgHog3HxWRB/fZ/4W+wN1F5ObQYHwAAAABJRU5ErkJggg==" Reference="1GdAO05-kUSm0MyX40KrRg/T32lvIcjq0Otklo96ImI7w" Selector="&lt;html app='msedge.exe' title='Chamados - GLPI' /&gt;" Url="https://glpi.exemplo.com.br/" Version="V3">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="693e2972681349d3a877762415176650.jpg" xmlns="">0q3oCCo_gBUeRR6roarw-Gw</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

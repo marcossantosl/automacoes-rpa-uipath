@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Baixar o arquivo não se…(1)",
+  "Type": "Element",
+  "Id": "PvRpLIv780StBas4sgnABA",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/PvRpLIv780StBas4sgnABA",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/67QHAcJtvUWwe_jQBEhzwQ",
+  "Created": "2026-08-12T14:05:22.5342634Z",
+  "Updated": "2026-08-12T14:05:22.5342634Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

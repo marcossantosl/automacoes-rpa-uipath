@@ -1,0 +1,6 @@
+{
+  "Name": "Reboot APS",
+  "ProjectType": "Process",
+  "Description": "Processo em Branco",
+  "MainFile": "Main.xaml"
+}

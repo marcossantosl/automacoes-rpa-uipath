@@ -1,0 +1,14 @@
+﻿{
+  "Name": "System Tools",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "tg6151ebhUCEgoNhwodTcA",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/tg6151ebhUCEgoNhwodTcA",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/67QHAcJtvUWwe_jQBEhzwQ",
+  "Created": "2026-08-12T18:12:46.1381938Z",
+  "Updated": "2026-08-12T18:12:46.1381938Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

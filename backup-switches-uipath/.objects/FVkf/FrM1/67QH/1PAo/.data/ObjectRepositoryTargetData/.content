@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UT8csqO_akKhkWRPB2oobw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="10.0.0.64" DesignTimeRectangle="540, 500, 30, 30" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='icon-menu-arrow' idx='2' parentid='menu' tag='SPAN' /&gt;" Guid="d0fbe11c-17a7-4e24-ab22-1385015158b5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SG3452 1.20' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="343a773293bef5eeef20348be28a785f.jpg" xmlns="">0Qn8EKF6nXEi7nRnugdJS3A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

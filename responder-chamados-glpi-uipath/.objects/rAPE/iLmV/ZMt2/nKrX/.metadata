@@ -1,0 +1,13 @@
+﻿{
+  "Name": "ID Título Status Última…(1)",
+  "Type": "Element",
+  "Id": "nKrX0f5Z_E-Oq-2TqfXnRQ",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/nKrX0f5Z_E-Oq-2TqfXnRQ",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/ZMt2nRtLFU62Ua28-JQO8g",
+  "Created": "2026-06-17T17:34:14.58163Z",
+  "Updated": "2026-06-17T17:34:14.58163Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

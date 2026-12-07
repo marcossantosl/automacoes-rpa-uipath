@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Autenticação - GLPI",
+  "Type": "Screen",
+  "Id": "ZMt2nRtLFU62Ua28-JQO8g",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/ZMt2nRtLFU62Ua28-JQO8g",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/iLmVwmaOdUSF2vGdsVbx-A",
+  "Created": "2026-06-17T17:29:28.2348527Z",
+  "Updated": "2026-06-17T17:29:28.2348527Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

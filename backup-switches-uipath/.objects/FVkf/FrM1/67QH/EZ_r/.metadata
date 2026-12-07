@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Backup",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "EZ_r0dYZW0C-C9Y_EnhRsQ",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/EZ_r0dYZW0C-C9Y_EnhRsQ",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/67QHAcJtvUWwe_jQBEhzwQ",
+  "Created": "2026-08-13T17:41:22.0237711Z",
+  "Updated": "2026-08-13T17:41:22.0237711Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

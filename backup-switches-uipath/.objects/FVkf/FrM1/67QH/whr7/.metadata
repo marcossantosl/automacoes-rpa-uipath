@@ -1,0 +1,13 @@
+﻿{
+  "Name": "grouping(5)",
+  "Type": "Element",
+  "Id": "whr7BWVU2EuFuncy5jyK_A",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/whr7BWVU2EuFuncy5jyK_A",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/67QHAcJtvUWwe_jQBEhzwQ",
+  "Created": "2026-08-12T14:06:12.9368154Z",
+  "Updated": "2026-08-12T14:06:12.9368154Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="t3Xs-jRVP0GtkQpQ0T6Qvg" Reference="1GdAO05-kUSm0MyX40KrRg/OEpfgSO7BUGTrsuqS--2kg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="1e03c23a-b25c-4d54-acc0-606a3b9dab7c" DesignTimeRectangle="182, 204, 598, 24" DesignTimeScaleFactor="1" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd /&gt;&lt;wnd title='ShellView' /&gt;&lt;wnd /&gt;&lt;ctrl name='Modo de Exibição de Itens' role='list' /&gt;&lt;ctrl automationid='*' /&gt;" Guid="806d64f8-ee17-404e-baca-aa3040242a84" ImageAccuracyArgument="0" ScopeSelectorArgument="&lt;wnd app='msedge.exe' title='Abrir' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="[UiPath.UIAutomationNext.Enums.NWaitForReady.Complete]">
+      <imageRef attrName="InformativeScreenshot" originalValue="921d702b4898470417b7f2a42d01c795.jpg" xmlns="">0RKpqiF8MlESchF694xsTPA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

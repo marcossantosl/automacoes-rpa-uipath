@@ -1,0 +1,13 @@
+﻿{
+  "Name": "chrome.exe Erro de priv…(1)",
+  "Type": "Element",
+  "Id": "nPfktBfoQEieiqMbge6Hjw",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/nPfktBfoQEieiqMbge6Hjw",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/67QHAcJtvUWwe_jQBEhzwQ",
+  "Created": "2026-08-12T13:23:16.1407517Z",
+  "Updated": "2026-08-12T13:23:16.1407517Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Abrir",
+  "Type": "Screen",
+  "Id": "h1kJDti_Tk6in6JJMqGVsw",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/h1kJDti_Tk6in6JJMqGVsw",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/FKFIwCZ4W0mWgQO6x0NZiQ",
+  "Created": "2026-06-18T11:09:16.3223675Z",
+  "Updated": "2026-06-18T11:09:16.3223675Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

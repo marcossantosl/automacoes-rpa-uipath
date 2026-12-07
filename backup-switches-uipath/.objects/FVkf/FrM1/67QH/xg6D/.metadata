@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Log In",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "xg6Dh8i2VUK7ujSGvAx3vA",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/xg6Dh8i2VUK7ujSGvAx3vA",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/67QHAcJtvUWwe_jQBEhzwQ",
+  "Created": "2026-08-12T12:46:54.8935288Z",
+  "Updated": "2026-08-12T12:46:54.8935288Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

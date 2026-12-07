@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="t7lfCReq_UGLBY4vVjgmVg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="10.0.0.34/rpSys.html" DesignTimeRectangle="1875, 117, 32, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableCol='9' tableRow='1' tag='TABLE' /&gt;&lt;webctrl tableCol='7' tableRow='1' tag='DIV' /&gt;" Guid="e5ed3163-1714-4c39-a5a6-6ff743feace2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Web Configurator' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5215a4b1f36d5619caa908b71b77a8eb.jpg" xmlns="">03TMeqiWG80iueK3vTVDJTw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

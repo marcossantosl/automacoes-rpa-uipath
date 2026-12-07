@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Super-Admin Root entity…(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "w1pABXPrcku6QbssosX5lA",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/w1pABXPrcku6QbssosX5lA",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/V-OibwxU5E2fx0Vc0qxAGg",
+  "Created": "2026-06-17T19:47:22.2082441Z",
+  "Updated": "2026-06-17T19:47:22.2082441Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

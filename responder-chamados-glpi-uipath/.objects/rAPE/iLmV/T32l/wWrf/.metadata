@@ -1,0 +1,12 @@
+﻿{
+  "Name": "ID Título Status Última…",
+  "Type": "Element",
+  "Id": "wWrfWfG-b0SjmdVxkmh6tQ",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/wWrfWfG-b0SjmdVxkmh6tQ",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/T32lvIcjq0Otklo96ImI7w",
+  "Created": "2026-06-17T18:37:55.8502855Z",
+  "Updated": "2026-06-17T18:37:55.8502855Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

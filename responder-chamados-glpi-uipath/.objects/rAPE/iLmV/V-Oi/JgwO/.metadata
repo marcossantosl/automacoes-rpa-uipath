@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Fechado",
+  "Type": "Element",
+  "Id": "JgwOEb1Z8UuqesV5KbS6Ow",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/JgwOEb1Z8UuqesV5KbS6Ow",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/V-OibwxU5E2fx0Vc0qxAGg",
+  "Created": "2026-08-06T18:27:10.0762253Z",
+  "Updated": "2026-08-06T18:27:10.0762253Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

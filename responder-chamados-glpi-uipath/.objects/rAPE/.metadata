@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Chamados - GLPI",
+  "Type": "App",
+  "Id": "rAPE0w3OqkyS6CRp6qXoag",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/rAPE0w3OqkyS6CRp6qXoag",
+  "Created": "2026-06-17T16:23:40.8461564Z",
+  "Updated": "2026-06-17T16:23:40.8461564Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

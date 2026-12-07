@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Abrir",
+  "Type": "App",
+  "Id": "oifvyuuxbkCU5VGfQNqNHg",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/oifvyuuxbkCU5VGfQNqNHg",
+  "Created": "2026-06-18T11:09:16.2787178Z",
+  "Updated": "2026-06-18T11:09:16.2787178Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

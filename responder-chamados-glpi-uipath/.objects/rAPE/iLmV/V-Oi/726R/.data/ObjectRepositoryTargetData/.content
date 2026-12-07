@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="V2su2nhdN0WhTvyWC0PBiQ" Reference="1GdAO05-kUSm0MyX40KrRg/726RTWuObUe0sMZK8ajL9g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="glpi.exemplo.com.br/front/ticket.php" DesignTimeRectangle="1869, 94, 32, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='    ' css-selector='body&amp;gt;div&amp;gt;header&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;a&amp;gt;span' tag='SPAN' /&gt;" Guid="8a7c8577-07ad-42f0-8f8d-12be027dec81" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Chamados - GLPI' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b8354c64d5a814f527cb699f2df5a51d.jpg" xmlns="">0FWT0woV7UECmpNqoJIIXRA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

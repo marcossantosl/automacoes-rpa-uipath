@@ -1,0 +1,53 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get Asset",
+      "activityId": "GetRobotAsset_1",
+      "resource": "asset",
+      "key": "contadorGLPI",
+      "id": "assetcontadorGLPIcontadorGLPIFalse",
+      "value": {
+        "name": {
+          "defaultValue": "contadorGLPI",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Get Credential TecnicoA",
+      "activityId": "GetRobotCredential_1",
+      "resource": "asset",
+      "key": "Cred_TecnicoA",
+      "id": "assetCred_TecnicoACred_TecnicoAFalse",
+      "value": {
+        "name": {
+          "defaultValue": "Cred_TecnicoA",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Get Credential TecnicoB",
+      "activityId": "GetRobotCredential_2",
+      "resource": "asset",
+      "key": "Cred_TecnicoB",
+      "id": "assetCred_TecnicoBCred_TecnicoBFalse",
+      "value": {
+        "name": {
+          "defaultValue": "Cred_TecnicoB",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}

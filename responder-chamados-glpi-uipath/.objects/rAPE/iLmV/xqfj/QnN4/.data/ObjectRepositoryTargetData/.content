@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="oGnpTeTY90SYXm0J2_8YOg" Reference="1GdAO05-kUSm0MyX40KrRg/QnN4By5o90WXkTMsREDOjA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="glpi.exemplo.com.br" ContentHash="V0E0ukOG_Ey1TrlDv3dElw" DesignTimeRectangle="983, 436, 115, 14" DesignTimeScaleFactor="0.800000011920929" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='A' /&gt;" Guid="37b4db5f-f7e2-44d1-950a-0ba9c460f660" ImageAccuracyArgument="0" Reference="1GdAO05-kUSm0MyX40KrRg/QnN4By5o90WXkTMsREDOjA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Autenticação - GLPI' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="b93d8aef75cd762db829c1d8b25147d4.jpg" xmlns="">0pb_KRHkGpEeLdBL68h9o6g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

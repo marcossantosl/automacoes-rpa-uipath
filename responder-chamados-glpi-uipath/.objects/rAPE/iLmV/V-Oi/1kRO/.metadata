@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Arraste e solte seu arq…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "1kROeGnzDUqe-pPjMZAHyw",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/1kROeGnzDUqe-pPjMZAHyw",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/V-OibwxU5E2fx0Vc0qxAGg",
+  "Created": "2026-06-18T12:00:48.7360821Z",
+  "Updated": "2026-06-18T12:00:48.7360821Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Iy7_PvEnuEWihx2kpI8EKQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="10.0.0.64" DesignTimeRectangle="368, 389, 210, 36" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Backup Config' class='text' parentid='menu' tag='SPAN' /&gt;" Guid="1914b8a9-0776-4391-9418-6f5ebf2a7337" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SG3452 1.20' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="15f207033366d30f10534e9a29560986.jpg" xmlns="">0FHyy0t5nE0CkF308k6S7sw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

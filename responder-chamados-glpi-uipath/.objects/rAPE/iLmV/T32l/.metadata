@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Chamados - GLPI",
+  "Type": "Screen",
+  "Id": "T32lvIcjq0Otklo96ImI7w",
+  "Reference": "1GdAO05-kUSm0MyX40KrRg/T32lvIcjq0Otklo96ImI7w",
+  "ParentRef": "1GdAO05-kUSm0MyX40KrRg/iLmVwmaOdUSF2vGdsVbx-A",
+  "Created": "2026-06-17T16:23:40.9053655Z",
+  "Updated": "2026-06-17T16:23:40.9053655Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

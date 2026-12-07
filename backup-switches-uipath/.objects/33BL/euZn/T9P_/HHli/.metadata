@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Backup Config",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "HHliSfr73kC3E21jDMgMgw",
+  "Reference": "q1Uzsq5GRkSigeBmoLw-Ew/HHliSfr73kC3E21jDMgMgw",
+  "ParentRef": "q1Uzsq5GRkSigeBmoLw-Ew/T9P_nxtgtk2li_DHam1saw",
+  "Created": "2026-08-11T18:22:50.882356Z",
+  "Updated": "2026-08-11T18:22:50.882356Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
